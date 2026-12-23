@@ -1,0 +1,4 @@
+# Employee attrition (Streamlit + Random Forest)
+
+    pip install -r requirements.txt
+    streamlit run app.py
